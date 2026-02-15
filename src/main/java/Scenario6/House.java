@@ -1,4 +1,4 @@
-package Scenario5;
+package Scenario6;
 
 // House.java
 public class House extends Building {

@@ -1,4 +1,4 @@
-package Scenario3;
+package Scenario1;
 
 // Building.java
 public class Building {

@@ -1,8 +1,7 @@
-package Scenario4;
+package Scenario5;
 
-import java.util.Scanner;
 import java.io.File;
-import Scenario1.*;
+import java.util.Scanner;
 
 public class ArrayBagTest {
 
@@ -61,5 +60,21 @@ public class ArrayBagTest {
         // v. Final verification
         System.out.println("\nFinal Bag Contents:");
         System.out.println(bag);
+
+// Scenario 5: added to test contains and getFrequencyof
+        System.out.println("\n---- Testing contains() and getFrequencyOf() ----");
+        Building existingBuilding = new Building("1 Extra St", "Any Owner");
+        Building nonExistingBuilding = new Building("4 Extra St", "Owner4");
+
+        // ---- Test contains() ----
+        System.out.println("contains(1 Extra St) expected: true  ->  "
+                + bag.contains(existingBuilding));
+        System.out.println("contains(4 Extra St) expected: false ->  "
+                + bag.contains(nonExistingBuilding));
+
+        // ---- Test getFrequencyOf ----
+        System.out.println("Frequency of 1 Extra St expected: 1  ->  "
+                + bag.getFrequencyOf(existingBuilding));
     }
 }
+

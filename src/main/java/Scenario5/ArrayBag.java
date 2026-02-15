@@ -1,6 +1,4 @@
-package Scenario4;
-import Scenario1.Building;
-import Scenario2.BagInterface;
+package Scenario5;
 
 public class ArrayBag implements BagInterface {
 
@@ -55,10 +53,29 @@ public class ArrayBag implements BagInterface {
     @Override
     public void clear() { }
 
+// Scenario 5: add these two methods
     @Override
-    public int getFrequencyOf(Building anEntry) {return 0;}
+    public int getFrequencyOf(Building anEntry) {
+        // Count how many times anEntry appears in the bag
+        int counter = 0;
+        for (int i = 0; i < numberOfEntries; i++) {
+            if (anEntry.equals(bag[i])) {
+                counter++;
+            }
+        }
+        return counter;
+    }
 
     @Override
-    public boolean contains(Building anEntry) {return false;}
+    public boolean contains(Building anEntry) {
+        // Return true if we find a matching entry in the bag
+        for (int i = 0; i < numberOfEntries; i++) {
+            if (anEntry.equals(bag[i])) {
+                return true;
+            }
+        }
+        return false;
+    }
+
 }
 

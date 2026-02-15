@@ -1,4 +1,4 @@
-package Scenario5;
+package Scenario6;
 
 import java.io.File;
 import java.util.Scanner;
@@ -75,6 +75,25 @@ public class ArrayBagTest {
         // ---- Test getFrequencyOf ----
         System.out.println("Frequency of 1 Extra St expected: 1  ->  "
                 + bag.getFrequencyOf(existingBuilding));
+
+// EXERCISE EXTENSION – VERIFICATION OF REMOVAL METHODS
+// After implementing all remaining methods in ArrayBag,
+// 1. Test remove():
+//    - Call remove() to remove one unspecified Building.
+//    - Print the returned object.
+//    - Confirm that the bag size decreases by one.
+// 2. Test remove(Building anEntry):
+//    - Create a Building object whose address exists in the bag.
+//    - Call remove(anEntry) and confirm it returns true.
+//    - Verify that its frequency decreases.
+//    - Also test with a Building that does NOT exist
+//      and confirm the method returns false.
+// 3. Test clear():
+//    - Call clear() to remove all elements.
+//    - Confirm that isEmpty() returns true.
+//    - Confirm that getCurrentSize() returns 0.
+//    - Print the bag contents to verify it is empty.
+
     }
 }
 

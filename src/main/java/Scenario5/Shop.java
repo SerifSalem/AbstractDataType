@@ -1,4 +1,4 @@
-package Scenario1;
+package Scenario5;
 
 // Shop.java
 public class Shop extends Building {

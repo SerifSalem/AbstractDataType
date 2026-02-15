@@ -1,4 +1,4 @@
-package Scenario5;
+package Scenario6;
 
 // This interface defines the behaviors of a Bag ADT
 // The Bag will store Building objects from the Anytown project

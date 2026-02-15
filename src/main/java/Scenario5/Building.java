@@ -1,4 +1,4 @@
-package Scenario1;
+package Scenario5;
 
 // Building.java
 public class Building {
@@ -27,5 +27,26 @@ public class Building {
     public String toString() {
         return this.address + " occupied by " + this.owner;
     }
+
+    // This equals() method overrides the standard equals() method
+    // defined in the built-in Object class (java.lang.Object)
+    @Override
+    public boolean equals(Object other) {
+
+        // Check if the object being compared is a Building
+        if (other instanceof Building) {
+
+            // Convert the Object into a Building
+            Building otherBuilding = (Building) other;
+
+            // Two buildings are equal if they have the same address
+            return this.address.equals(otherBuilding.address);
+        }
+
+        // If the object is not a Building, they are not equal
+        return false;
+    }
+
 }
+
 
